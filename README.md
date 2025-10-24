@@ -1,11 +1,82 @@
-Next.js App Router - Project Structure Scripts
+ 
 
-This repository contains scripts to quickly scaffold an ideal and organized folder structure for a Next.js (App Router) project. It will save you a lot of time when starting a new project.
+---
 
-Folder & File Structure
+## 🧱 Next.js Project Scaffolding Scripts
 
-This script will generate the following directory tree with empty files, perfectly organizing your project from the start.
+![Next.js](https://img.shields.io/badge/Next.js-14-black?style=for-the-badge\&logo=nextdotjs)
+![Node.js](https://img.shields.io/badge/Node.js-20-green?style=for-the-badge\&logo=nodedotjs)
+![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20Linux%20%7C%20Mac-blue?style=for-the-badge\&logo=windows)
+![License](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)
+![Author](https://img.shields.io/badge/Author-Sandipan%20Kr%20Bag-orange?style=for-the-badge)
 
+---
+
+### 🚀 Overview
+
+This repository provides powerful **scaffolding scripts** (`.bat` for Windows, `.sh` for Mac/Linux) to instantly generate a **well-organized, scalable, and production-ready folder structure** for your **Next.js (App Router)** projects.
+
+It helps you skip repetitive setup tasks and jump straight into building your app logic.
+
+Perfect for:
+
+* 🧑‍💻 **Admin Panels**
+* 👥 **User Dashboards**
+* 🌐 **Public Websites**
+
+---
+
+### ⚙️ How to Use
+
+#### 1️⃣ Create a new Next.js project
+
+```bash
+npx create-next-app@latest your-project-name
+```
+
+👉 When prompted:
+
+> Would you like to use the `src/` directory?
+> Select: **Yes**
+
+---
+
+#### 2️⃣ Navigate to your project
+
+```bash
+cd your-project-name
+```
+
+---
+
+#### 3️⃣ Run the script
+
+Download the appropriate script file into your project root:
+
+* **Windows:** `create_structure.bat`
+* **Mac/Linux:** `create_structure.sh`
+
+Then run it:
+
+##### 🪟 On Windows
+
+Simply **double-click** the `create_structure.bat` file.
+
+##### 🐧 On Mac/Linux
+
+```bash
+chmod +x create_structure.sh
+./create_structure.sh
+```
+
+✅ That’s it!
+Your full **Next.js project structure** will be created automatically.
+
+---
+
+### 🌲 Folder Structure
+
+```
 src/
 ├── app/
 │   ├── (admin)/
@@ -64,58 +135,60 @@ src/
 │   └── providers.jsx
 └── public/
     └── favicon.ico
+```
 
+---
 
-What's in this structure?
+### ✨ Features
 
-This script creates the necessary folders for a modern Next.js application, including:
+✅ **Clean Architecture** — Follows scalable Next.js folder patterns
+✅ **App Router Ready** — Fully compatible with Next.js 14+
+✅ **Admin & User Separation** — Organized route groups for both sides
+✅ **API Structure Included** — Pre-built folder for backend routes
+✅ **Reusable Components** — Common, Auth & Admin components ready
+✅ **Database Models Ready** — With Mongoose.js structure included
+✅ **Global Providers** — Pre-configured Auth & Theme providers
 
-src/app: The main directory for the App Router.
+---
 
-Route Groups: (admin) and (user) groups to separate the admin and user panels, each with its own layout.
+### 🤝 Contributing
 
-API Routes: src/app/api for backend logic.
+We welcome all contributions! 🚀
+If you have ideas to improve the script or structure, feel free to:
 
-Components: src/components for reusable components (divided into common, admin, auth).
+1. **Fork** this repository
+2. **Create a Feature Branch**
 
-Lib & Utils: src/lib (for database connections, third-party services, and utility functions).
+   ```bash
+   git checkout -b feature/AmazingFeature
+   ```
+3. **Commit your Changes**
 
-Models: src/models (for Mongoose/Prisma schemas).
+   ```bash
+   git commit -m 'Add some AmazingFeature'
+   ```
+4. **Push to the Branch**
 
-Providers: src/providers (for global contexts like Auth and Theme).
+   ```bash
+   git push origin feature/AmazingFeature
+   ```
+5. **Open a Pull Request**
 
-How to Use
+---
 
-First, create a new Next.js project in your terminal. Make sure to select "Yes" when asked "Would you like to use src/ directory?".
+### 👤 Author
 
-npx create-next-app@latest your-project-name
+**Sandipan Kr Bag**
+💼 Senior Full Stack Developer
+🎥 [YouTube: sndp bag 4 you](https://www.youtube.com/@sndpbag4you)
+💻 [GitHub: sndpbag](https://github.com/sndpbag)
 
+---
 
-Navigate into your new project folder:
+### 📜 License
 
-cd your-project-name
+This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
 
+---
 
-Copy the script file (.bat or .sh) from this repository into the root of your new project folder.
-
-For Windows:
-
-Simply double-click the create_structure.bat file.
-
-For Mac/Linux:
-
-Open your terminal and make the script executable:
-
-chmod +x create_structure.sh
-
-
-Run the script:
-
-./create_structure.sh
-
-
-That's it! All your folders and empty files will be created instantly.
-
-License
-
-This project is licensed under the MIT License. See the LICENSE file for deta
+ 
